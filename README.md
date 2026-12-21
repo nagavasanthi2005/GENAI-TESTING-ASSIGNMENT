@@ -45,7 +45,7 @@ Conclusion
 
 This repository represents my learning journey in software testing. I will continue improving my knowledge and practical testing skills by exploring different application features and test scenarios.
 
-Knowledge Base:
+4.Knowledge Base:
 College Name-Sri Vasavi Engineering College,Tadepalligudem,W.G,Andhra Pradesh.
 Course-B.Tech in CSE,AI,DS,IT,EEE,Civil
 Fees-77000(CSE),56000(AI),47000(IT),76000(EEE)
@@ -107,7 +107,7 @@ Campus Facilities
 •	Library and canteen
 •	Good laboratories and 24x7 Wi-Fi
 •	Good faculty and a nice environment
-Knowledge Base:
+5.Knowledge Base:
 College Name-Sri Vasavi Engineering College,Tadepalligudem,W.G,Andhra Pradesh.
 Course-B.Tech in CSE,AI,DS,IT,EEE,Civil
 Fees-77000(CSE),56000(AI),47000(IT),76000(EEE)
@@ -131,12 +131,7 @@ Response2 from gemini:
 Mujhe Nahi Pata
 (The provided knowledge base lists canteen as a facility for Sri Vasavi Engineering College, Tadepalligudem, W.G, Andhra Pradesh, but does not include a mess menu.)
 
-
-
-
-
-
-Knowledge base:
+6.Knowledge base:
 Student name:Aarohi Jaykar
 Age:21
 Emcet rank:2000
@@ -180,7 +175,7 @@ Campus Placement:Infosys
 Rule:if you dont know then just say "I dont know"
 Prompt:what is the address of aarohi jaykar?
 Response 2: I don't know.
- 					FEW SHOT
+ 					                                                                FEW SHOT
 Example:
 TC-01|Valid login|email=a@b.com,pwd=Valid@123|Dashboard opens
 Now write 5 more test cases in the same formate for the login page
@@ -190,7 +185,7 @@ TC-03|Invalid password|email=a@b.com,pwd=Wrong@123|Invalid password error displa
 TC-04|Empty email field|email=,pwd=Valid@123|Email required error displayed
 TC-05|Empty password field|email=a@b.com,pwd=|Password required error displayed
 TC-06|Both fields empty|email=,pwd=|Validation messages displayed for both fields
-CHAIN-OF-THOUGHT
+                                                                          CHAIN-OF-THOUGHT
 Rule:ages 18 to 60 can apply
 First list the partiitons
 Then list the boundary values
@@ -215,7 +210,7 @@ TC-03|Just above minimum age|age=19|Application accepted
 TC-04|Just below maximum age|age=59|Application accepted
 TC-05|Maximum valid age|age=60|Application accepted
 TC-06|Age above maximum|age=61|Application rejected
-ROLE BASED PROMPT	
+                                                                       ROLE BASED PROMPT	
 Example:
 TC-01|Valid login|email=a@b.com,pwd=Valid@123|Dashboard opens
 Now write 5 more test cases in the same formate for the login page
@@ -251,8 +246,7 @@ Once you share the story, I'll deliver:
 4.	Indian e-commerce-specific scenarios (UPI, COD, GST, PIN codes, coupons).
 5.	Expected results for every test case.
 I'll prioritize actual business impact rather than simply testing every field.
-
-STRUCTURED OUTPUT
+                                                     STRUCTURED JSON
 1.Return ONLY a JSON array.Each item:{"id","title","steps","expected"}for 2 login test cases
 RESPONSE:
 [ { "id": "TC-01", "title": "Valid login with correct credentials", "steps": [ "Open the login page", "Enter a registered email address: a@b.com", "Enter the correct password: Valid@123", "Click the Login button" ], "expected": "User successfully logs in and is redirected to the dashboard." }, { "id": "TC-02", "title": "Login with incorrect password", "steps": [ "Open the login page", "Enter a registered email address: a@b.com", "Enter an incorrect password: Wrong@123", "Click the Login button" ], "expected": "Login is rejected and an appropriate invalid credentials error message is displayed." } ]
