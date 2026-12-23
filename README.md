@@ -1,3 +1,4 @@
+23A81A6119-GOPIREDDY NAGA VASANTHI
 Software Testing Assignment
 Introduction
 
@@ -43,3 +44,5 @@ To understand manual testing concepts, improve test case writing skills, identif
 Conclusion
 
 This repository represents my learning journey in software testing. I will continue improving my knowledge and practical testing skills by exploring different application features and test scenarios.
+
+s (TC-01 to TC-10).
